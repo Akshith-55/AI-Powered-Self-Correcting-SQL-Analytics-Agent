@@ -49,7 +49,7 @@ except ImportError:
     ollama = None
 
 MAX_ATTEMPTS = 3
-DEFAULT_MODEL = "qwen2.5-coder:7b-instruct"
+DEFAULT_MODEL = "qwen2.5:3b"
 
 
 # ---------------------------------------------------------------------------

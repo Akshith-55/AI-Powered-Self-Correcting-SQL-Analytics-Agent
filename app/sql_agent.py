@@ -28,8 +28,8 @@ from app.prompts import SYSTEM_SQL_GENERATION, build_sql_generation_prompt, SQL_
 
 # Default local model. Any Ollama-pulled instruct model that's reasonably
 # good at SQL works here — swap via the `model` argument or DEFAULT_MODEL
-# below. Pull it first with: ollama pull qwen2.5-coder:7b-instruct
-DEFAULT_MODEL = "qwen2.5-coder:7b-instruct"
+# below. Pull it first with: ollama pull qwen2.5:3b
+DEFAULT_MODEL = "qwen2.5:3b"
 
 # Statement keywords that must NEVER appear in generated SQL — this is a
 # read-only agent. This is a lightweight guard on the raw text, not a full
@@ -122,7 +122,7 @@ def generate_sql(
             the schema's own "Relationships:" section (if present) is
             relied on instead.
         model: Ollama model tag to use. Must already be pulled locally
-            (e.g. `ollama pull qwen2.5-coder:7b-instruct`).
+            (e.g. `ollama pull qwen2.5:3b).
         dialect: SQL dialect to target. Defaults to SQLite.
         host: optional Ollama server URL (e.g. "http://localhost:11434").
             If None, the ollama client's default is used.

@@ -30,7 +30,7 @@ except ImportError:
 
 from app.prompts import SYSTEM_RESULT_VALIDATION, build_result_validation_prompt
 
-DEFAULT_MODEL = "qwen2.5-coder:7b-instruct"
+DEFAULT_MODEL = "qwen2.5:3b"
 
 # Thresholds — deliberately simple, tuned for a one-day project rather than
 # statistically rigorous.

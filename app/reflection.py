@@ -36,7 +36,7 @@ except ImportError as exc:  # pragma: no cover
 from app.prompts import SYSTEM_SQL_CORRECTION, build_sql_correction_prompt, SQL_DIALECT
 from app.sql_executor import validate_read_only
 
-DEFAULT_MODEL = "qwen2.5-coder:7b-instruct"
+DEFAULT_MODEL = "qwen2.5:3b"
 
 _FENCE_PATTERN = re.compile(r"```(?:sql)?\s*\n?(.*?)```", flags=re.DOTALL | re.IGNORECASE)
 _SQL_START_PATTERN = re.compile(r"\b(SELECT|WITH)\b", flags=re.IGNORECASE)
